@@ -58,7 +58,7 @@ Zero-dimensional energy balance model of Fraedrich (1978) as used by Ashwin et a
 | Dataset | Version | File | Source |
 | --- | --- | --- | --- |
 | HadCRUT5 global annual mean | 5.2.0.0 | `data/raw/HadCRUT.5.2.0.0.analysis.summary_series.global.annual.csv` | Met Office Hadley Centre and CRU (Morice et al., 2021) |
-| CERES EBAF-TOA global monthly means | Ed4.2.1 | `data/raw/ceres_ebaf_toa_ed4.2.1_global_monthly.csv` | NASA Langley, doi:10.5067/TERRA-AQUA-NOAA20/CERES/EBAF_L3B.004.2.1 |
+| CERES EBAF-TOA global monthly means | Ed4.2.1 | `data/raw/ceres_ebaf_toa_ed4.2.1_global_monthly.csv` | NASA Langley, doi:10.5067/TERRA-AQUA-NOAA20/CERES/EBAF-TOA_L3B004.2.1 |
 
 The CERES file is an exact text copy (4 decimal places) of the variables gsolar_mon, gtoa_sw_all_mon, gtoa_lw_all_mon and gtoa_net_all_mon from the downloaded NetCDF subset (March 2000 to December 2025). Absolute temperatures use a 1961–1990 global mean of 14.0 °C (Jones et al., 1999).
 
@@ -74,7 +74,7 @@ One global temperature with no geography or deep ocean; a quadratic albedo with 
 
 - Ashwin, P., Wieczorek, S., Vitolo, R. and Cox, P. (2012) Tipping points in open systems: bifurcation, noise-induced and rate-dependent examples in the climate system. *Phil. Trans. R. Soc. A*, 370, 1166–1184. doi:10.1098/rsta.2011.0306
 - Ritchie, P.D.L., Clarke, J.J., Cox, P.M. and Huntingford, C. (2021) Overshooting tipping point thresholds in a changing climate. *Nature*, 592, 517–523. doi:10.1038/s41586-021-03263-2
-- Ritchie, P., Karabacak, Ö. and Sieber, J. (2019) Inverse-square law between time and amplitude for crossing tipping thresholds. *Proc. R. Soc. A*, 475.
+- Ritchie, P., Karabacak, Ö. and Sieber, J. (2019) Inverse-square law between time and amplitude for crossing tipping thresholds. *Proc. R. Soc. A*, 475, 20180504. doi:10.1098/rspa.2018.0504
 - Morice, C.P. et al. (2021) An updated assessment of near-surface temperature change from 1850: the HadCRUT5 data set. *J. Geophys. Res. Atmos.*, 126, e2019JD032361.
 - Forster, P. et al. (2021) The Earth's energy budget, climate feedbacks, and climate sensitivity. In *Climate Change 2021: The Physical Science Basis*, IPCC AR6 WGI, 923–1054.
 
