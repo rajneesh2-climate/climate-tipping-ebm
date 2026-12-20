@@ -11,7 +11,7 @@ M = 1.0                      # solar factor [-]
 E_SA = 0.62                  # effective emissivity [-]
 A2 = 1.6927                  # albedo intercept [-]
 B2 = 1.690e-5                # albedo curvature [K^-2]
-C = 1.0e8                    # heat capacity [J m^-2 K^-1] (about 1e8 in paper; confirm)
+C = 1.0e8                    # heat capacity [J m^-2 K^-1] (Ashwin et al. 2012, Table 1)
 
 # --- Heat capacity check: C = RHO_W * C_W * H_MIX * F_OCEAN ---
 RHO_W = 1025.0               # seawater density [kg m^-3]
@@ -25,7 +25,7 @@ B2_B = 1.04e-5               # [K^-2]
 M_RATE_B = -0.0004           # change in m per year [yr^-1]
 
 # --- N-tipping (Ashwin Fig. 7c) ---
-NOISE_N = 1.0                # noise intensity (check units in paper)
+NOISE_N = 1.0                # noise intensity [1/yr], Ashwin et al. 2012, Eq. 4.4
 
 # --- R-tipping (Ashwin Fig. 7a,b) ---
 B2_INIT = 1.690e-5           # [K^-2]
