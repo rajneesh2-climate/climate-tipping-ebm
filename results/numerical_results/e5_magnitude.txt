@@ -1,0 +1,17 @@
+E5: step forcings, starting from today's warm state T0 = 291.57 K   (tipping threshold F_c = -0.3017 W m^-2)
+   F (W m^-2)   new T+ (K)   change (K)   95% time (yr)   outcome
+       -1.00         none            -               -    TIPS after 69 yr
+       -0.50         none            -               -    TIPS after 157 yr
+       -0.31         none            -               -    TIPS after 958 yr
+       -0.29       287.50        -4.06             269    stays warm
+       -0.20       289.45        -2.11             124    stays warm
+       -0.10       290.65        -0.92              94    stays warm
+        0.50       294.71        +3.15              51    stays warm
+        1.00       296.93        +5.36              41    stays warm
+        2.00       300.29        +8.72              31    stays warm
+        3.00       302.94       +11.37              26    stays warm
+        3.93       305.04       +13.48              23    stays warm
+        4.00       305.19       +13.63              23    stays warm
+Model climate sensitivity (F = 3.93 W m^-2): 13.5 K
+Linear estimate -F_2x / lambda at today's state: 32.7 K
+IPCC AR6: best estimate 3.0 K, likely range 2.5-4.0 K

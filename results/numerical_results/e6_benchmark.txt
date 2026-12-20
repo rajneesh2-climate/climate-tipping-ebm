@@ -1,0 +1,10 @@
+E6: model (warm equilibrium) against observations (CERES + HadCRUT5, 2001-2025)
+Quantity                                 Model      Observed
+Global mean temperature (K)             291.57        287.88
+Planetary albedo                        0.2560        0.2905
+Effective emissivity                    0.6200        0.6175
+d(alpha)/dT (per K)                   -0.00985      -0.00853  +/- 0.00091 (1 s.e.)
+  detrended regression                              -0.00403  +/- 0.00163
+  model value at observed T           -0.00973
+Climate sensitivity ECS (K)               13.5           3.0  (IPCC AR6, likely 2.5-4.0)
+Regression of albedo on temperature: r = -0.89, p = 0.000, n = 25 years

@@ -1,0 +1,12 @@
+E2: equilibria and stability at baseline (Ashwin et al. 2012, Table 1 values)
+T+ (stable warm state)        = 291.565 K
+T- (unstable threshold)       = 281.339 K
+albedo at T+                  = 0.2560
+feedback parameter lambda     = -0.1201 W m^-2 K^-1
+g'(T+)                        = -0.03790 per year
+relaxation time tau           = 26.38 years
+critical solar factor m_c     = 0.99873
+critical forcing F_c (formula)= -0.3017 W m^-2
+critical forcing F_c (numeric)= -0.3017 W m^-2
+V2 kick decay rate (fitted)   = -0.03793 per year
+V2 difference from g'(T+)     = 0.070 %  (PASS)

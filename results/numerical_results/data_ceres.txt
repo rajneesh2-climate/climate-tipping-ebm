@@ -1,0 +1,8 @@
+CERES EBAF-TOA Ed4.2.1 global means: 310 months (2000-03 to 2025-12); missing values: 0
+Complete years used: 2001-2025 (25 years)
+Energy closure check: max |N - (S_in - S_up - OLR)| = 0.0014 W m^-2
+Mean 2001-2025:  S_in = 340.22   S_up = 98.83   OLR = 240.48   N = +0.90  W m^-2
+Mean N 2006-2018 = +0.85 W m^-2   (IPCC AR6: 0.79 [0.52 to 1.06])
+Trend in N 2001-2025 = +0.45 W m^-2 per decade
+Planetary albedo alpha_obs: mean 0.2905, range 0.2861 to 0.2933
+Effective emissivity e_obs (T_clim = 14.0 C): mean 0.6175, range 0.6160 to 0.6192

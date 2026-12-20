@@ -1,0 +1,18 @@
+E7: distance from baseline to the fold (warm state disappears) for each parameter
+Parameter         Baseline    Fold value   Change needed
+I0                    1366       1364.26         -0.127%
+e                     0.62      0.620791         +0.128%
+a2                  1.6927       1.69358         +0.052%
+b2                1.69e-05   1.68892e-05         -0.064%
+
+CERES solar input 2001-2025: I0 = 4 x S_in = 1360.87 W m^-2 (-0.376% vs the paper's 1366.0)
+  warm state with the observed I0: NONE - beyond the fold
+Observed effective emissivity range 2001-2025: 0.6160 to 0.6192
+  T+ at those values: 299.77 K and 293.85 K  (baseline 291.57 K)
+
+Heat capacity C changes only time scales:
+ depth (m)   C (J m^-2 K^-1)  r_c (per yr)  crit. t_e at A=0.02 (yr)
+        20         5.791e+07        0.3038                       242
+        30         8.687e+07        0.2025                       362
+        50         1.448e+08        0.1215                       604
+       100         2.896e+08        0.0608                      1208

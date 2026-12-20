@@ -1,0 +1,25 @@
+E3: rate-induced tipping
+(a) linear ramp of the default shift: critical duration = 30.73 years
+    ramps FASTER than this tip; slower ramps recover
+(b) smallest b2_final allowing R-tipping = 1.8106e-05 K^-2
+    (final threshold T- just reaches the starting warm state)
+    b2_final (K^-2)   r_c (per year)
+    1.8161e-05      0.3819
+    1.8309e-05      0.2021
+    1.8458e-05      0.1282
+    1.8607e-05      0.0917
+    1.8756e-05      0.0710
+    1.8905e-05      0.0579
+    1.9054e-05      0.0489
+    1.9202e-05      0.0424
+    1.9351e-05      0.0374
+    1.9500e-05      0.0335
+(c) V4 scaling test: r_c x C
+    C (J m^-2 K^-1)   r_c (per year)   r_c x C
+    8.000e+07        0.2199          1.7594e+07
+    9.000e+07        0.1955          1.7594e+07
+    9.500e+07        0.1852          1.7594e+07
+    1.000e+08        0.1759          1.7594e+07
+    1.100e+08        0.1599          1.7594e+07
+    1.200e+08        0.1466          1.7594e+07
+    spread of r_c x C = 0.000 %  (PASS)

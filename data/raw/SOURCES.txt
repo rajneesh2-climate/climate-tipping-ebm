@@ -1,0 +1,3 @@
+HadCRUT.5.2.0.0 global annual CSV, downloaded 2026-12-03 from metoffice.gov.uk/hadobs/hadcrut5
+CERES EBAF-TOA Ed4.2.1 global monthly means, downloaded 2026-12-07 from ceres.larc.nasa.gov
+ceres_ebaf_toa_ed4.2.1_global_monthly.csv: exact text copy (4 decimals) of gsolar_mon, gtoa_sw_all_mon, gtoa_lw_all_mon, gtoa_net_all_mon from CERES_EBAF-TOA_Ed4.2.1_Subset_200003-202512.nc

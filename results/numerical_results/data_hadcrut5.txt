@@ -1,0 +1,8 @@
+HadCRUT5 5.2.0.0 global annual mean (anomalies relative to 1961-1990)
+Years kept: 1850-2025 (176 years; 1 incomplete year(s) dropped)
+Missing values: 0   Missing years: none
+Mean anomaly 1850-1900 (pre-industrial reference): -0.359 K
+Mean anomaly 2016-2025:                            +0.934 K
+Warming 2016-2025 relative to 1850-1900:           +1.294 K
+Mean anomaly 2001-2025 (CERES period, used in E6): +0.728 K
+Average width of 95% range, 1850s: 0.306 K;  2016-2025: 0.073 K
